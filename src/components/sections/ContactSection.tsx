@@ -137,11 +137,10 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ initialEmergency
             {/* Google Map Preview */}
             <div className="rounded-2xl overflow-hidden border border-paper-300 aspect-[16/9] relative bg-paper-200">
               <iframe
-                title="Didsbury Dental Practice Location Map"
-                src="https://maps.google.com/maps?q=90%20Barlow%20Moor%20Road,%20Manchester%20M20%202PN&t=&z=15&ie=UTF8&iwloc=&output=embed"
-                className="w-full h-full border-0 grayscale hover:grayscale-0 transition-all duration-500"
+                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d9510.582634158287!2d-2.242224!3d53.421163!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487bb265b39471d1%3A0x8cea46c710e8423f!2sDidsbury%20Dental%20Practice!5e0!3m2!1sen!2sus!4v1795967473021!5m2!1sen!2sus"
                 loading="lazy"
-              />
+                title="Didsbury Dental Practice Location Map"
+                className="w-full h-full border-0 grayscale hover:grayscale-0 transition-all duration-500"></iframe>
             </div>
           </div>
 
@@ -282,11 +281,10 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ initialEmergency
                         type="button"
                         key={time.id}
                         onClick={() => setFormData({ ...formData, preferredTime: time.id })}
-                        className={`p-2.5 rounded-lg border text-xs font-sans text-center transition-colors ${
-                          formData.preferredTime === time.id
-                            ? 'bg-ink-950 text-white font-medium border-ink-950'
-                            : 'bg-paper-50 border-paper-300 text-ink-800 hover:border-ink-400'
-                        }`}
+                        className={`p-2.5 rounded-lg border text-xs font-sans text-center transition-colors ${formData.preferredTime === time.id
+                          ? 'bg-ink-950 text-white font-medium border-ink-950'
+                          : 'bg-paper-50 border-paper-300 text-ink-800 hover:border-ink-400'
+                          }`}
                       >
                         {time.label}
                       </button>
